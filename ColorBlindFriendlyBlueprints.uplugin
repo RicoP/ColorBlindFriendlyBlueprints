@@ -1,0 +1,27 @@
+{
+	"FileVersion": 3,
+	"Version": 1,
+	"VersionName": "1.0",
+	"FriendlyName": "Color Blind Friendly Blueprints",
+	"Description": "Switch the pin and node title colors of the Blueprint editor between color-blind friendly palettes, live, from a dropdown in Editor Preferences > Plugins.",
+	"Category": "Editor",
+	"CreatedBy": "Ricopin",
+	"CreatedByURL": "https://rico.berlin",
+	"DocsURL": "",
+	"MarketplaceURL": "",
+	"SupportURL": "",
+	"EngineVersion": "",
+	"CanContainContent": false,
+	"EnabledByDefault": true,
+	"IsBetaVersion": false,
+	"IsExperimentalVersion": false,
+	"Installed": false,
+	"Modules": [
+		{
+			"Name": "ColorBlindFriendlyBlueprints",
+			"Type": "Editor",
+			"LoadingPhase": "PostEngineInit",
+			"TargetAllowList": [ "Editor" ]
+		}
+	]
+}
