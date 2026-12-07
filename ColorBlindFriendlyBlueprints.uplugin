@@ -21,7 +21,8 @@
 			"Name": "ColorBlindFriendlyBlueprints",
 			"Type": "Editor",
 			"LoadingPhase": "PostEngineInit",
-			"TargetAllowList": [ "Editor" ]
+			"TargetAllowList": [ "Editor" ],
+			"PlatformAllowList": [ "Win64", "Mac", "Linux" ]
 		}
 	]
 }
